@@ -1,7 +1,7 @@
 The purpose is to plan, track, and review frontend development progress for Guess n’ Gobble, a web mystery food delivery service where users can create accounts, log in, select food preferences, and order items. 
 
-Duration: 15 mins on Google Meet
-Scrum Master: Sreejonty
+Duration: 15 mins on Google Meet.
+Scrum Master: Sreejonty.
 Team Members: Marium 
 
 Agenda:
